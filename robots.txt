@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-7d8dee87eb.yglea.cn/sitemap.xml

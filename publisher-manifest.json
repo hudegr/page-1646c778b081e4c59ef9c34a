@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "cf666ae2d6b6954f187501c5",
+  "owner": "hudegr",
+  "repo": "page-1646c778b081e4c59ef9c34a",
+  "title": "shopee",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1646c778b081e4c59ef9c34a",
+      "a": "shopee",
+      "b": "",
+      "entity": "shopee",
+      "brand": "shopee",
+      "separator": "",
+      "path": "index.html",
+      "hash": "383e25a6f742494bc211f4cfd7ba1d188b4e40a7feb506003f7e5022c528c748",
+      "content": {
+        "keyword1": "shopee",
+        "keyword2": "",
+        "primary_entity": "shopee",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "shopee 提供冷静克制的说明书口吻，通过长文叙事开篇、无边框留白卡片与单列大卡套餐展示，为您解读品牌理念与服务细节。",
+          "AI_DESCRIPTION": "shopee 提供冷静克制的说明书口吻，通过长文叙事开篇、无边框留白卡片与单列大卡套餐展示，为您解读品牌理念与服务细节。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root {--bg-color: #2b2421;--text-color: #d8ded9;--accent-color: #7fffd4;--panel-bg: #352e2a;--border-color: #4a403b;--font-family: system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif}\n* {box-sizing: border-box;margin: 0;padding: 0}\nbody {background-color: var(--bg-color);color: var(--text-color);font-family: var(--font-family);line-height: 1.7;padding: 0 1rem}\nheader {border-bottom: 1px solid var(--border-color);padding: 1rem 0;margin-bottom: 3rem}\nnav {max-width: 900px;margin: 0 auto;display: flex;justify-content: space-between;align-items: center}\n.brand-logo {font-weight: 700;letter-spacing: 0.1em;color: var(--accent-color);text-decoration: none}\n.nav-links {display: flex;gap: 2rem;list-style: none}\n.nav-links a {color: var(--text-color);text-decoration: none;font-size: 0.9rem}\n.nav-links a:hover {color: var(--accent-color)}\nmain {max-width: 900px;margin: 0 auto 5rem auto}\n.hero-section {margin-bottom: 4rem}\nh1 {font-size: 2.5rem;font-weight: 400;margin-bottom: 1.5rem;color: var(--accent-color);letter-spacing: -0.02em}\n.hero-intro {font-size: 1.15rem;color: #b0b8b3;margin-bottom: 2rem}\nsection {margin-bottom: 4rem}\nh2 {font-size: 1.5rem;margin-bottom: 1.5rem;font-weight: 500;border-left: 3px solid var(--accent-color);padding-left: 0.75rem}\np {margin-bottom: 1.25rem}\n.plans-container {display: flex;flex-direction: column;gap: 2rem}\n.plan-card {background-color: var(--panel-bg);padding: 2.5rem;border-radius: 4px}\n.plan-name {font-size: 1.25rem;font-weight: 600;margin-bottom: 0.5rem;color: var(--accent-color)}\n.plan-price {font-size: 1.5rem;margin-bottom: 0.5rem}\n.plan-annual {font-size: 0.85rem;color: #9aa29e;margin-bottom: 1.5rem}\n.plan-features {list-style: none;margin-bottom: 1.5rem}\n.plan-features li {margin-bottom: 0.5rem;font-size: 0.95rem}\n.plan-features li::before {content: \"— \";color: var(--accent-color)}\n.btn {display: inline-block;background-color: var(--accent-color);color: #1a1513;padding: 0.75rem 1.5rem;border-radius: 2px;text-decoration: none;font-weight: 600;font-size: 0.9rem}\n.faq-container {display: flex;flex-direction: column;gap: 1rem}\ndetails {background-color: var(--panel-bg);padding: 1.25rem;border-radius: 4px}\nsummary {font-weight: 500;cursor: pointer;color: var(--text-color)}\ndetails[open] summary {color: var(--accent-color);margin-bottom: 1rem}\ndetails p {color: #b0b8b3;font-size: 0.95rem;margin-bottom: 0}\nfooter {max-width: 900px;margin: 0 auto 3rem auto;border-top: 1px solid var(--border-color);padding-top: 2rem;text-align: center;font-size: 0.85rem;color: #88908b}\n@media (max-width: 768px) {\n  h1 {font-size: 2rem}\n  .nav-links {display: none}\n}\n</style><header>\n  <nav>\n    <a href=\"#\" class=\"brand-logo\">shopee</a>\n    <ul class=\"nav-links\">\n      <li><a href=\"#narrative\">叙事</a></li>\n      <li><a href=\"#instructions\">说明</a></li>\n      <li><a href=\"#plans\">方案</a></li>\n      <li><a href=\"#faq\">问答</a></li>\n    </ul>\n  </nav>\n</header>\n\n<main>\n  <div class=\"hero-section\" id=\"narrative\">\n    <h1>shopee：关于边界与秩序的构想</h1>\n    <p class=\"hero-intro\">在信息流动的当下，技术往往倾向于制造喧嚣。shopee 试图退回克制的位置，以专栏文章般的冷静视角，重新审视连接、效率与用户之间的实质关系。以下内容不包含夸张的修辞，仅陈述系统架构与使用规范。</p>\n    <p>我们认为，卓越的工具应当隐匿于后台。无论是网络吞吐量的分配，还是节点路由的选择，均经过精密计算，以确保在不同环境下的稳定性。本说明书将逐一拆解 shopee 的核心设计逻辑、服务分级与常见疑问。</p>\n  </div>\n\n  <section id=\"instructions\">\n    <h2>使用说明与规范</h2>\n    <p>系统采用模块化设计。在接入网络前，请确保您已阅读并理解各项配置要求。所有流量分发均遵循公平原则，严禁进行任何超出服务协议的非合规操作。</p>\n    <p>客户端配置过程已被简化为标准步骤：导入凭证、选择就近节点、启动连接。若遇到网络波动，系统将自动进行冗余切换，无需人工干预。</p>\n  </section>\n\n  <section id=\"plans\">\n    <h2>服务层级与方案</h2>\n    <div class=\"plans-container\">\n      \n      <div class=\"plan-card\">\n        <div class=\"plan-name\">基础版</div>\n        <div class=\"plan-price\">¥15/月</div>\n        <div class=\"plan-annual\">按年付仅需 ¥150/年</div>\n        <ul class=\"plan-features\">\n          <li>每月 100GB 极速流量</li>\n          <li>支持 3 台设备同时在线</li>\n          <li>解锁基础流媒体</li>\n          <li>普通线路节点池</li>\n        </ul>\n        <a href=\"#\" class=\"btn\">选择基础版</a>\n      </div>\n\n      <div class=\"plan-card\">\n        <div class=\"plan-name\">旗舰版</div>\n        <div class=\"plan-price\">¥35/月</div>\n        <div class=\"plan-annual\">按年付仅需 ¥350/年</div>\n        <ul class=\"plan-features\">\n          <li>每月 300GB 极速流量</li>\n          <li>支持 5 台设备同时在线</li>\n          <li>全节点原生流媒体解锁</li>\n          <li>IPLC 专线游戏加速优化</li>\n          <li>7x24 优先工单支持</li>\n        </ul>\n        <a href=\"#\" class=\"btn\">选择旗舰版</a>\n      </div>\n\n      <div class=\"plan-card\">\n        <div class=\"plan-name\">团队版</div>\n        <div class=\"plan-price\">¥85/月</div>\n        <div class=\"plan-annual\">按年付仅需 ¥850/年</div>\n        <ul class=\"plan-features\">\n          <li>每月 1000GB 极速流量</li>\n          <li>支持 20 台设备同时在线</li>\n          <li>VIP 专属高带宽节点</li>\n          <li>支持企业定制路由</li>\n          <li>专属客户经理服务</li>\n        </ul>\n        <a href=\"#\" class=\"btn\">选择团队版</a>\n      </div>\n\n    </div>\n  </section>\n\n  <section id=\"faq\">\n    <h2>常见问题</h2>\n    <div class=\"faq-container\">\n      \n      <details>\n        <summary>如何开始使用 shopee 的各项服务？</summary>\n        <p>在选定合适的方案并完成订阅后，您将在用户面板获得专属的配置链接或订阅码。将其导入至兼容的客户端软件中，即可同步节点列表并建立连接。</p>\n      </details>\n\n      <details>\n        <summary>流量额度是如何计算与重置的？</summary>\n        <p>流量计算包含上行与下行总和。每月固定的流量重置周期以您最初开通服务的自然日为准，未用尽的流量不跨月累积。</p>\n      </details>\n\n      <details>\n        <summary>不同套餐之间的节点有何区别？</summary>\n        <p>基础版使用标准共享线路，满足日常浏览需求；旗舰版及团队版引入了专线优化与高带宽节点，延迟更低且具备更强的抗干扰能力。</p>\n      </details>\n\n      <details>\n        <summary>遇到连接异常时应如何排查？</summary>\n        <p>请首先检查本地网络环境，尝试更新订阅或更换其他可用节点。若问题持续存在，可通过工单系统提交详细日志以获取技术协助。</p>\n      </details>\n\n    </div>\n  </section>\n</main>\n\n<footer>\n  <p>© shopee System Documentation. 保留所有权利。</p>\n</footer>",
+          "hash": "6beda5e2dc06d834ebc6f16874894119dcc9b9aaa88592dfc71d4d3c81d5e97a",
+          "seo": {
+            "title": "shopee - 专栏文章与使用说明",
+            "keywords": "shopee, 专栏文章, 使用说明, 常见问题",
+            "description": "shopee 提供冷静克制的说明书口吻，通过长文叙事开篇、无边框留白卡片与单列大卡套餐展示，为您解读品牌理念与服务细节。"
+          },
+          "provider": "grok",
+          "model": "gemini-3.7-flash",
+          "design": {
+            "no": "8028",
+            "hero": "5 长文叙事开篇，像专栏文章",
+            "palette": "9 深棕配薄荷",
+            "nav": "1 顶部细横条",
+            "card": "1 无边框仅靠留白分隔",
+            "plans_view": "4 单列大卡依次堆叠",
+            "faq_view": "4 details 折叠",
+            "tone": "1 冷静克制的说明书口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "yglea.cn",
+    "host": "p-7d8dee87eb.yglea.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "82f628734d11670f1634430d119dda0e0c97a9711c7cd3621725377b4e494149",
+    "sitemap.xml": "52dbde8d1aebee5de6186bf339af7f4b01841b60a7d35664ecdb8b6bd7f1e9d2",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "adc3288e1b0857837ef068833cd6bfa89882d53b22719ff4fc6c0a0d93b3b423",
+    "robots.txt": "1a6149c339e93fe457198097ab921a6d4a86f44c5c2404def40e28af5a537f99",
+    "1019e386447bbb6230db92cfe589f18a.txt": "2970d26392719572b88782f1adae40f0c875a449aabaae3c89877e2b0532956a"
+  },
+  "revision": "829652e1a0c8ec95ee797f193be16fd02297df9727d7a535e94bccfa73b0e812"
+}
